@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Automated Cloud Database Backup">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111b3a"/>
+      <stop offset="100%" stop-color="#0d1328"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (behind text) -->
+  <circle cx="220" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;200;230" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (bottom & side decorative, never overlapping title) -->
+  <path d="M 60 275 Q 300 250 600 275 T 1140 275" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="60" cy="275" r="4" fill="#38bdf8">
+    <animate attributeName="cx" values="60;600;1140" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Text (Guaranteed unobstructed) -->
+  <g transform="translate(600, 128)" text-anchor="middle">
+    <text y="0" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Automated Cloud Database Backup
+    </text>
+    <rect x="-180" y="18" width="360" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text y="54" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated Open-Source PITR, WAL Archiving, Kubernetes Operators &amp; SaaS Platforms
+    </text>
+  </g>
+
+  <!-- Feature Pills (below subtitle) -->
+  <g transform="translate(600, 224)" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-285, 0)">
+      <rect x="-75" y="-14" width="150" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text y="5" fill="#7dd3fc">WAL &amp; PITR</text>
+    </g>
+    <g transform="translate(-95, 0)">
+      <rect x="-75" y="-14" width="150" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text y="5" fill="#a5b4fc">K8s Operators</text>
+    </g>
+    <g transform="translate(95, 0)">
+      <rect x="-75" y="-14" width="150" height="28" rx="14" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+      <text y="5" fill="#e9d5ff">Encrypted S3</text>
+    </g>
+    <g transform="translate(285, 0)">
+      <rect x="-75" y="-14" width="150" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text y="5" fill="#6ee7b7">CoW Branching</text>
+    </g>
+  </g>
+</svg>
